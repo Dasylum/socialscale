@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SocialScale.Api/SocialScale.Api.csproj" />
+  <Project Path="SocialScale.Application/SocialScale.Application.csproj" />
+  <Project Path="SocialScale.Domain/SocialScale.Domain.csproj" />
+  <Project Path="SocialScale.Infrastructure/SocialScale.Infrastructure.csproj" />
+</Solution>

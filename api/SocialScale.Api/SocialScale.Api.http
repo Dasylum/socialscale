@@ -1,0 +1,6 @@
+@SocialScale.Api_HostAddress = http://localhost:5254
+
+GET {{SocialScale.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
